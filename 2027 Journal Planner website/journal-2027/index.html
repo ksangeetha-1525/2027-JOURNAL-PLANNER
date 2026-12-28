@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2027 Journal Planner</title>
+<meta name="claude:search" content="A fill-in 2027 journal planner with daily, weekly and monthly pages. Type on the lines, tap shapes to colour them and add photos. Teal and pink pages laid out like a paper planner.">
+<style>
+body{margin:0;background:#dfe6e5;color:#22303c;font:14px system-ui,sans-serif}
+header{position:sticky;top:0;z-index:5;background:#2f6f6a;color:#fff;display:flex;flex-wrap:wrap;gap:6px;padding:8px;justify-content:center;align-items:center}
+button,select{font:inherit;border:0;border-radius:6px;padding:6px 10px;background:#fff;color:#22303c;max-width:100%}
+#status{width:100%;text-align:center;font-size:12px}
+#wrap{overflow:auto;padding:10px}
+#page{position:relative;width:min(100%,800px);margin:0 auto;aspect-ratio:595.3/841.9;background:#fff;container-type:inline-size;box-shadow:0 2px 10px #0003}
+svg{position:absolute;inset:0;width:100%;height:100%;font-family:Helvetica,Arial,'Liberation Sans',sans-serif}
+text{pointer-events:none;white-space:pre}
+.lk{fill:transparent;cursor:pointer}
+.tap{fill:transparent;cursor:pointer}
+.f{position:absolute;box-sizing:border-box;border:0;margin:0;background:transparent;color:#1d3f8f;font:1.7cqw Helvetica,Arial,sans-serif;padding:0 .4cqw;resize:none;border-radius:2px}
+.f:focus{outline:1px solid #d6568a;background:#fff8}
+.ph{cursor:pointer;background-size:cover;background-position:center}
+</style></head><body>
+<header>
+<button id="prev" aria-label="Previous page">‹</button><select id="jump" aria-label="Go to page"></select><button id="next" aria-label="Next page">›</button>
+<button id="idx">Index</button><button id="today">Today</button><button id="zo" aria-label="Zoom out">−</button><button id="zi" aria-label="Zoom in">+</button>
+<button id="bk">Backup</button><button id="rs">Restore</button><input type="file" id="file" accept=".json" hidden><input type="file" id="pic" accept="image/*" hidden>
+<div id="status">Loading your journal…</div>
+</header>
+<div id="wrap"><div id="page"></div></div>
+<script src="pages.js"></script>
+<script src="app.js"></script>
+</body></html>
